@@ -3,14 +3,14 @@ PURPOSE:
     (S_define file for SIM_TASTAN)
 LIBRARY DEPENDENCIES:
     (
-      (tastan/src/tastan_init.c)
-      (tastan/src/tastan_analytic.c)
-      (tastan/src/tastan_shutdown.c)
+      (src/tastan_init.c)
+      (src/tastan_analytic.c)
+      (src/tastan_shutdown.c)
     )
 *************************************************************/
 
 #include "sim_objects/default_trick_sys.sm"
-##include "/include/tastan_analytic.h"
+##include "include/tastan_analytic.h"
 
 class TastanSimObject : public Trick::SimObject{
     public:

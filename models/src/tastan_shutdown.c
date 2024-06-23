@@ -5,7 +5,7 @@ PURPOSE: (Print the final tastan state.)
 #include "../include/tastan.h"
 #include "trick/exec_proto.h"
 
-int cannon_shutdown( TASTAN* tastan) {
+int tastan_shutdown( TASTAN* tastan) {
     double t = exec_get_sim_time();
     printf( "========================================\n");
     printf( "      Cannon Ball State at Shutdown     \n");
