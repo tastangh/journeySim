@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "tastan.h": "c",
+        "exec_proto.h": "c"
+    }
+}
