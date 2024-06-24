@@ -49,3 +49,22 @@ int tastan_integ(TASTAN *tastan)
 
     return (ipass);
 }
+
+double journey_impact( TASTAN* tastan ) {
+    double tgo ; /* time-to-go */
+    double now ; /* current integration time. */
+    
+    tastan->rf.error = tastan->currentPos[1] ;              /* Specify the event boundary. */
+    now = get_integ_time() ;               /* Get the current integration time */
+    tgo = regula_falsi( now, &(tastan->rf) ) ;  /* Estimate remaining integration time. */ 
+    if (tgo == 0.0) {                      /* If we are at the event, it's action time! */
+        now = get_integ_time() ;
+        reset_regula_falsi( now, &(tastan->rf) ) ; 
+        tastan->journey = 1 ;
+        tastan->journeyTime = now ;
+        tastan->currentPos[0] = 0.0 ; tastan->currentVel[1] = 0.0 ;
+        tastan->acc[0] = 0.0 ; tastan->acc[1] = 0.0 ;
+        fprintf(stderr, "\n\nIMPACT: t = %.9f, pos[0] = %.9f\n\n", now, tastan->currentPos[0] ) ;
+    }
+    return (tgo) ;
+}

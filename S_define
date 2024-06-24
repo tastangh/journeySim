@@ -23,12 +23,14 @@ public:
         ("initialization") tastan_init(&tastan);
         ("derivative") tastan_deriv(&tastan);
         ("integration") trick_ret = tastan_integ(&tastan);
+        ("dynamic_event") journey_impact(&tastan);
         ("shutdown") tastan_shutdown(&tastan);
     }
 };
 
 TastanSimObject dyn;
-IntegLoop dyn_integloop (0.01) dyn ;
-void create_connections() {
+IntegLoop dyn_integloop(0.01) dyn;
+void create_connections()
+{
     dyn_integloop.getIntegrator(Runge_Kutta_4, 4);
 }
