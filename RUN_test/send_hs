@@ -1,0 +1,28 @@
+|L   1|2024/06/23,15:49:54|mtastan| |T 0|0.000000| Freeze ON. Simulation time holding at 0.000000 seconds.
+|L   1|2024/06/23,15:50:35|mtastan| |T 0|0.000000| Freeze OFF.
+|L   0|2024/06/23,15:50:41|mtastan| |T 0|5.200000| 
+     REALTIME SHUTDOWN STATS:
+     REALTIME TOTAL OVERRUNS:            0
+            ACTUAL INIT TIME:        0.423
+         ACTUAL ELAPSED TIME:       46.665
+|L   0|2024/06/23,15:50:41|mtastan| |T 0|5.200000| 
+SIMULATION TERMINATED IN
+  PROCESS: 0
+  ROUTINE: Executive_loop_single_thread.cpp:98
+  DIAGNOSTIC: Reached termination time
+
+              SIMULATION START TIME:        0.000
+               SIMULATION STOP TIME:        5.200
+            SIMULATION ELAPSED TIME:        5.200
+                 USER CPU TIME USED:        0.459
+               SYSTEM CPU TIME USED:        0.172
+              SIMULATION / CPU TIME:        8.242
+       INITIALIZATION USER CPU TIME:        0.354
+     INITIALIZATION SYSTEM CPU TIME:        0.069
+               SIMULATION RAM USAGE:       81.660MB
+      (External program RAM usage not included!)
+  VOLUNTARY CONTEXT SWITCHES (INIT):           15
+INVOLUNTARY CONTEXT SWITCHES (INIT):            1
+   VOLUNTARY CONTEXT SWITCHES (RUN):         2287
+ INVOLUNTARY CONTEXT SWITCHES (RUN):            0
+

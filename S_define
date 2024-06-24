@@ -1,41 +1,28 @@
 /************************TRICK HEADER*************************
 PURPOSE:
-    (S_define file for SIM_MEHMET)
+    (S_define file for SIM_TASTAN)
 LIBRARY DEPENDENCIES:
-    ((Mehmet.cpp)
-    (Driving.cpp)
-    (Flying.cpp)
-    (MehmetForce.cpp)
-    (MehmetInit.cpp)
-    (MehmetInteg.cpp)
-    (MehmetPrint.cpp)
-    (MehmetShutdown.cpp)
-    (MehmetState.cpp)
-    (Walking.cpp))
+    (
+      (src/tastan_init.c)
+      (src/tastan_analytic.c)
+      (src/tastan_shutdown.c)
+    )
 *************************************************************/
 
 #include "sim_objects/default_trick_sys.sm"
+##include "include/tastan_analytic.h"
 
-##include "Mehmet.hh"
-##include "Driving.hh"
-##include "Flying.hh"
-##include "MehmetForce.hh"
-##include "MehmetInit.hh"
-##include "MehmetInteg.hh"
-##include "MehmetPrint.hh"
-##include "MehmetShutdown.hh"
-##include "MehmetState.hh"
-##include "Walking.hh"
+class TastanSimObject : public Trick::SimObject{
+    public:
+    TASTAN tastan;
 
-class MehmetSimObject : public Trick::SimObject {
-public:
-    Mehmet mehmet;
-    MehmetState mehmetState;  
-
-
-    MehmetSimObject() {
-        ("initialization")  mehmet.initializer.state_init(mehmetState);
+    TastanSimObject(){
+        ("default_data") tastan_default_data( &tastan ) ;
+        ("initialization") tastan_init( &tastan ) ;
+        (0.01, "scheduled") tastan_analytic( &tastan ) ;
+        ("shutdown") tastan_shutdown( &tastan ) ;
+       
     }
 };
 
-MehmetSimObject dyn;
+TastanSimObject dyn ;
