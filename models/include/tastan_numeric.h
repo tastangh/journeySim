@@ -2,8 +2,8 @@
 PURPOSE: ( Tastan Numeric Model )
 **************************************************************************/
 
-#ifndef CANNON_NUMERIC_H
-#define CANNON_NUMERIC_H
+#ifndef TASTAN_NUMERIC_H
+#define TASTAN_NUMERIC_H
 
 #include "tastan.h"
 

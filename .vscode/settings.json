@@ -4,7 +4,8 @@
         "--include-directory=${env:TRICK_HOME}/share/trick",
         "--include-directory=${env:TRICK_HOME}/include",
         "--include-directory=${env:TRICK_HOME}/include/trick",
-        "--include-directory=${workspaceFolder}/models"
+        "--include-directory=${workspaceFolder}/models",
+        "--include-directory=${workspaceFolder}/models/include"
     ],
     "clangd.path": "clangd",
     "clangd.onConfigChanged": "restart",
