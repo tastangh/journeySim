@@ -1,28 +1,33 @@
-|L   1|2024/06/23,15:49:54|mtastan| |T 0|0.000000| Freeze ON. Simulation time holding at 0.000000 seconds.
-|L   1|2024/06/23,15:50:35|mtastan| |T 0|0.000000| Freeze OFF.
-|L   0|2024/06/23,15:50:41|mtastan| |T 0|5.200000| 
+|L   1|2024/06/24,10:36:06|DESKTOP-ENJI10I| |T 0|0.000000| Freeze ON. Simulation time holding at 0.000000 seconds.
+|L   1|2024/06/24,10:36:50|DESKTOP-ENJI10I| |T 0|0.000000| Freeze OFF.
+|L   1|2024/06/24,10:36:52|DESKTOP-ENJI10I| |T 0|1.300000| Freeze ON. Simulation time holding at 1.300000 seconds.
+|L   1|2024/06/24,10:37:29|DESKTOP-ENJI10I| |T 0|1.300000| Freeze OFF.
+|L   1|2024/06/24,10:37:30|DESKTOP-ENJI10I| |T 0|2.400000| Freeze ON. Simulation time holding at 2.400000 seconds.
+|L   1|2024/06/24,10:37:39|DESKTOP-ENJI10I| |T 0|2.400000| Freeze OFF.
+|L   1|2024/06/24,10:37:40|DESKTOP-ENJI10I| |T 0|3.400000| Freeze ON. Simulation time holding at 3.400000 seconds.
+|L   0|2024/06/24,10:37:51|DESKTOP-ENJI10I| |T 0|3.400000| 
      REALTIME SHUTDOWN STATS:
      REALTIME TOTAL OVERRUNS:            0
-            ACTUAL INIT TIME:        0.423
-         ACTUAL ELAPSED TIME:       46.665
-|L   0|2024/06/23,15:50:41|mtastan| |T 0|5.200000| 
+            ACTUAL INIT TIME:        0.199
+         ACTUAL ELAPSED TIME:      104.627
+|L   0|2024/06/24,10:37:53|DESKTOP-ENJI10I| |T 0|3.400000| 
 SIMULATION TERMINATED IN
   PROCESS: 0
-  ROUTINE: Executive_loop_single_thread.cpp:98
-  DIAGNOSTIC: Reached termination time
+  ROUTINE: Executive_freeze_loop.cpp:85
+  DIAGNOSTIC: Sim control Shutdown
 
               SIMULATION START TIME:        0.000
-               SIMULATION STOP TIME:        5.200
-            SIMULATION ELAPSED TIME:        5.200
-                 USER CPU TIME USED:        0.459
-               SYSTEM CPU TIME USED:        0.172
-              SIMULATION / CPU TIME:        8.242
-       INITIALIZATION USER CPU TIME:        0.354
-     INITIALIZATION SYSTEM CPU TIME:        0.069
-               SIMULATION RAM USAGE:       81.660MB
+               SIMULATION STOP TIME:        3.400
+            SIMULATION ELAPSED TIME:        3.400
+                 USER CPU TIME USED:        0.319
+               SYSTEM CPU TIME USED:        0.141
+              SIMULATION / CPU TIME:        7.392
+       INITIALIZATION USER CPU TIME:        0.170
+     INITIALIZATION SYSTEM CPU TIME:        0.021
+               SIMULATION RAM USAGE:       57.211MB
       (External program RAM usage not included!)
-  VOLUNTARY CONTEXT SWITCHES (INIT):           15
+  VOLUNTARY CONTEXT SWITCHES (INIT):           10
 INVOLUNTARY CONTEXT SWITCHES (INIT):            1
-   VOLUNTARY CONTEXT SWITCHES (RUN):         2287
+   VOLUNTARY CONTEXT SWITCHES (RUN):         4386
  INVOLUNTARY CONTEXT SWITCHES (RUN):            0
 

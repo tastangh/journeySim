@@ -1,3 +1,4 @@
 log_frame_userjobs_main byte_order is little_endian
 log_frame_userjobs_main	double	     s	sys.exec.out.time
-log_frame_userjobs_main	double	     s	JOB_dyn.tastan_analytic.21.02(scheduled_0.010)
+log_frame_userjobs_main	double	     s	JOB_dyn.tastan_deriv.21.02(derivative)
+log_frame_userjobs_main	double	     s	JOB_dyn.tastan_integ.21.03(integration)

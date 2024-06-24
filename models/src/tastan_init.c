@@ -10,7 +10,7 @@ PURPOSE: (Set the initial data values)
 int tastan_default_data(TASTAN *tastan)
 {
     tastan->acc[0] = 0.0;
-    tastan->acc[1] = -9.81;
+    tastan->acc[1] = 0.0;
 
     tastan->initPos[0] = 0.0;
     tastan->initPos[1] = 0.0;

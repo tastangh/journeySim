@@ -4,25 +4,31 @@ PURPOSE:
 LIBRARY DEPENDENCIES:
     (
       (src/tastan_init.c)
-      (src/tastan_analytic.c)
+      (src/tastan_numeric.c)
       (src/tastan_shutdown.c)
     )
 *************************************************************/
 
 #include "sim_objects/default_trick_sys.sm"
-##include "include/tastan_analytic.h"
+##include "include/tastan_numeric.h"
 
-class TastanSimObject : public Trick::SimObject{
-    public:
+    class TastanSimObject : public Trick::SimObject
+{
+public:
     TASTAN tastan;
 
-    TastanSimObject(){
-        ("default_data") tastan_default_data( &tastan ) ;
-        ("initialization") tastan_init( &tastan ) ;
-        (0.01, "scheduled") tastan_analytic( &tastan ) ;
-        ("shutdown") tastan_shutdown( &tastan ) ;
-       
+    TastanSimObject()
+    {
+        ("default_data") tastan_default_data(&tastan);
+        ("initialization") tastan_init(&tastan);
+        ("derivative") tastan_deriv(&tastan);
+        ("integration") trick_ret = tastan_integ(&tastan);
+        ("shutdown") tastan_shutdown(&tastan);
     }
 };
 
-TastanSimObject dyn ;
+TastanSimObject dyn;
+IntegLoop dyn_integloop (0.01) dyn ;
+void create_connections() {
+    dyn_integloop.getIntegrator(Runge_Kutta_4, 4);
+}
