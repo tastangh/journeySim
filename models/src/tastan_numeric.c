@@ -11,7 +11,7 @@ int tastan_deriv(TASTAN *tastan)
 
     if (!tastan->journey)
     {
-        tastan->currentVel[0] = 10.0;
+        tastan->currentVel[0] = 1000.0;
     }
     else
     {
