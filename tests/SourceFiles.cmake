@@ -9,10 +9,12 @@ set(SOURCEFILES
 )
 
 set(INCLUDEDIRS
-    ${CMAKE_SOURCE_DIR}/../models/include/
+    # Trick Header File Dirs
     $ENV{TRICK_HOME}/include/
     $ENV{TRICK_HOME}/include/trick/
-
+    $ENV{TRICK_HOME}/include/trick/compat/
+    # Model Header File Dirs
+    ${CMAKE_SOURCE_DIR}/../models/include/
     
     
     
