@@ -1,7 +1,13 @@
 {
-    "files.associations": {
-        "tastan.h": "c",
-        "exec_proto.h": "c",
-        "tastan_numeric.h": "c"
-    }
+    "C_Cpp.intelliSenseEngine": "disabled",
+    "clangd.fallbackFlags": [
+        "--include-directory=${env:TRICK_HOME}/share/trick",
+        "--include-directory=${env:TRICK_HOME}/include",
+        "--include-directory=${env:TRICK_HOME}/include/trick",
+        "--include-directory=${workspaceFolder}/models"
+    ],
+    "clangd.path": "clangd",
+    "clangd.onConfigChanged": "restart",
+    "testMate.cpp.test.executables": "{tests}/**/*{tests}*",
+    "cmake.ignoreCMakeListsMissing": true,
 }

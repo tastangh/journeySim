@@ -10,9 +10,9 @@ PURPOSE: ( Tastan Numeric Model )
 #ifdef __cplusplus
 extern "C" {
 #endif
-int tastan_integ(TASTAN*) ;
-int tastan_deriv(TASTAN*) ;
-double journey_impact( TASTAN* ) ;
+int tastan_integ(TASTAN *);
+int tastan_deriv(TASTAN *);
+double journey_impact(TASTAN *);
 
 #ifdef __cplusplus
 }

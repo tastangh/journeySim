@@ -25,6 +25,9 @@ typedef struct
     REGULA_FALSI rf;
 
 } TASTAN;
+
+
+
 #ifdef __cplusplus
 extern "C"
 {
