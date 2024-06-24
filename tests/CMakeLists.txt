@@ -31,7 +31,43 @@ target_include_directories(tests PUBLIC
 target_link_libraries(tests PRIVATE 
     gtest_main
     gtest
-)
+    $ENV{TRICK_HOME}/trick_source/sim_services/include/object_Linux_11.4_x86_64/io_Executive.o
+    $ENV{TRICK_HOME}/trick_source/sim_services/include/object_Linux_11.4_x86_64/io_ExecutiveException.o   
+    
+    $ENV{TRICK_HOME}/lib/libtrick.a
+    # $ENV{TRICK_HOME}/lib/liber7_utils.a
+    # $ENV{TRICK_HOME}/lib/libtrick_comm.a
+    $ENV{TRICK_HOME}/lib/libtrick_connection_handlers.a
+    # $ENV{TRICK_HOME}/lib/libtrick_math.a
+     $ENV{TRICK_HOME}/lib/libtrick_mm.a
+    # $ENV{TRICK_HOME}/lib/libtrick_pyip.a
+    # $ENV{TRICK_HOME}/lib/libtrick_units.a
+    # $ENV{TRICK_HOME}/lib/libtrick_var_binary_parser.a
+    # $ENV{TRICK_HOME}/trick_source/data_products/DPX/lib_Linux_11.4_x86_64/libDPC.a
+    # $ENV{TRICK_HOME}/trick_source/data_products/DPX/lib_Linux_11.4_x86_64/libDPM.a
+    # $ENV{TRICK_HOME}/trick_source/data_products/DPX/lib_Linux_11.4_x86_64/libDPV.a
+    # $ENV{TRICK_HOME}/trick_source/data_products/lib_Linux_11.4_x86_64/libeqparse.a
+    # $ENV{TRICK_HOME}/trick_source/data_products/lib_Linux_11.4_x86_64/liblog.a
+    # $ENV{TRICK_HOME}/trick_source/data_products/lib_Linux_11.4_x86_64/libtrick_units.a
+    # $ENV{TRICK_HOME}/trick_source/data_products/lib_Linux_11.4_x86_64/libvar.a
+    # $ENV{TRICK_HOME}/trick_source/trick_utils/var_binary_parser/lib/libtrick_var_binary_parser.a
+    # /usr/lib/python3.10/config-3.10-x86_64-linux-gnu 
+    # /usr/lib/x86_64-linux-gnu 
+    # python3.10
+    # crypt 
+    # dl  
+    # m 
+    # m  
+    # python3.10 
+    # crypt 
+    # dl  
+    # m 
+    # m    
+    # udunits2 
+    # rt 
+    # m 
+    # dl
+ )
 
 include(GoogleTest)
 gtest_discover_tests(tests)
