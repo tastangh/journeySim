@@ -4,7 +4,7 @@ set(SOURCEFILES
     ${CMAKE_SOURCE_DIR}/../models/src/tastan_analytic.c
     ${CMAKE_SOURCE_DIR}/../models/src/tastan_shutdown.c
     # Test Files
-    ${CMAKE_SOURCE_DIR}/test_analytic.cpp
+    ${CMAKE_SOURCE_DIR}/test_shutdown.cpp
 
 )
 
