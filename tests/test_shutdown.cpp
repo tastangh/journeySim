@@ -1,12 +1,8 @@
 #include <gtest/gtest.h>
 #include "../include/tastan.h"
+#include "mocks/mock_exec_proto.h"
 
-// Mock function for exec_get_sim_time()
-extern "C" double exec_get_sim_time() {
-    return 123.456;
-}
 
-extern "C" int tastan_shutdown(TASTAN* tastan);
 
 // Test case for tastan_shutdown
 TEST(TastanShutdownTest, BasicTest) {
@@ -16,10 +12,7 @@ TEST(TastanShutdownTest, BasicTest) {
     tastan.currentVel[0] = 3.456789012;
     tastan.currentVel[1] = 4.567890123;
 
-
-
-    // Capture standard output
-    testing::internal::CaptureStdout();
+    exec_set_sim_time(123.456);
     tastan_shutdown(&tastan);
     std::string output = testing::internal::GetCapturedStdout();
 
