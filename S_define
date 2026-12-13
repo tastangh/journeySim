@@ -1,28 +1,27 @@
 /************************TRICK HEADER*************************
 PURPOSE:
-    (S_define file for SIM_TASTAN)
+    (S_define file for journeySim)
 LIBRARY DEPENDENCIES:
     (
-      (src/tastan_init.c)
-      (src/tastan_analytic.c)
-      (src/tastan_shutdown.c)
+      (src/journey_init.c)
+      (src/journey_analytic.c)
+      (src/journey_shutdown.c)
     )
 *************************************************************/
 
 #include "sim_objects/default_trick_sys.sm"
-##include "include/tastan_analytic.h"
+##include "include/journey_analytic.h"
 
-class TastanSimObject : public Trick::SimObject{
+class JourneySimObject : public Trick::SimObject {
     public:
-    TASTAN tastan;
+    JourneyModel journey;
 
-    TastanSimObject(){
-        ("default_data") tastan_default_data( &tastan ) ;
-        ("initialization") tastan_init( &tastan ) ;
-        (0.01, "scheduled") tastan_analytic( &tastan ) ;
-        ("shutdown") tastan_shutdown( &tastan ) ;
-       
+    JourneySimObject() {
+        ("default_data") journey_default_data(&journey);
+        ("initialization") journey_init(&journey);
+        (0.01, "scheduled") journey_analytic(&journey);
+        ("shutdown") journey_shutdown(&journey);
     }
 };
 
-TastanSimObject dyn ;
+JourneySimObject dyn;

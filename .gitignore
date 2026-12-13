@@ -1,0 +1,28 @@
+# NASA Trick generated build & runtime artifacts
+build/
+S_main_*.exe
+S_source.hh
+S_sie.resource
+S_sie.class
+trick_build.log
+*.d
+*.o
+*.a
+*.so
+
+# NASA Trick RUN_* outputs
+RUN_*/log_*
+RUN_*/S_job_execution
+RUN_*/S_run_summary
+RUN_*/_init_log.csv
+RUN_*/send_hs
+RUN_*/varserver_log
+RUN_*/chkpnt_*
+
+# Standalone test & IDE artifacts
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db

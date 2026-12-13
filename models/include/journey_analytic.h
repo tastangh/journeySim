@@ -1,14 +1,16 @@
 /*************************************************************************
-PURPOSE: ( Tastan Analytic Model )
+PURPOSE: (Analytic kinematics update for the journey model)
 **************************************************************************/
-#ifndef TASTAN_ANALYTIC_H
-#define TASTAN_ANALYTIC_H
-#include "tastan.h"
+#ifndef JOURNEY_ANALYTIC_H
+#define JOURNEY_ANALYTIC_H
+
+#include "journey_model.h"
+
 #ifdef __cplusplus
 extern "C"
 {
 #endif
-    int tastan_analytic(TASTAN*);
+    int journey_analytic(JourneyModel *);
 #ifdef __cplusplus
 }
 #endif
